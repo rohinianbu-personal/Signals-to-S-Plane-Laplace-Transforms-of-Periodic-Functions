@@ -5,9 +5,9 @@
 
 ---
 ### Course Objectives
-• Understand] Explain the Periodic Function Theorem and verify how a periodic signal with period \(T\) reduces an infinite Laplace integral to a finite integral over a single cycle \([0, T]\).
-• [Apply] Calculate the Laplace transform of standard periodic waveforms—such as square, sawtooth, and rectified sine waves—using the periodic transform formula.
-• [Analyze] Solve linear differential equations representing physical systems (such as RLC circuits) driven by periodic forcing functions to determine system response.
+1. [Understand] Explain the Periodic Function Theorem and verify how a periodic signal with period \(T\) reduces an infinite Laplace integral to a finite integral over a single cycle \([0, T]\).
+2. [Apply] Calculate the Laplace transform of standard periodic waveforms—such as square, sawtooth, and rectified sine waves—using the periodic transform formula.
+3. [Analyze] Solve linear differential equations representing physical systems (such as RLC circuits) driven by periodic forcing functions to determine system response.
 
 ---
 
