@@ -21,11 +21,10 @@ By the end of this notebook session, students will be able to:
 ---
 
   ### The 50-minute teaching sequence would be:
-Time	Teaching activity
-0–5 min	Introduce periodic functions using everyday and ECE signals
-5–12 min	Explain periodicity, fundamental period and waveform diagrams
-12–22 min	Derive the Laplace transform formula for periodic functions
-22–32 min	Solve two worked examples, including a square wave
-32–42 min	Demonstrate the interactive HTML simulation
-42–47 min	Student practice and misconception checks
-47–50 min	Recap and exit assessment
+1. 0–5 min	Introduce periodic functions using everyday and ECE signals
+2. 5–12 min	Explain periodicity, fundamental period and waveform diagrams
+3. 12–22 min	Derive the Laplace transform formula for periodic functions
+4. 22–32 min	Solve two worked examples, including a square wave
+5. 32–42 min	Demonstrate the interactive HTML simulation
+6. 42–47 min	Student practice and misconception checks
+7. 47–50 min	Recap and exit assessment
